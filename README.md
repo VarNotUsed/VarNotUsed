@@ -21,4 +21,3 @@ Serverless backends and APIs, React and Vue on the frontend.
 
 ## 📫 Contact & Links
 [![Discord](https://img.shields.io/badge/Discord-VarNotUsed-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/VarNotUsed)  
-[![npm](https://img.shields.io/badge/npm-Profile-CC3534?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/~varnotused)
