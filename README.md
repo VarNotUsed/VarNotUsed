@@ -7,7 +7,7 @@ Serverless backends and APIs, React and Vue on the frontend.
 ## 🧰 Tech Stack
 - Languages: TypeScript, JavaScript, Java, Go  
 - Frontend: React, Vue  
-- Backend / Serverless (supporting): Node.js, AWS Lambda, API Gateway, DynamoDB, CDK  
+- Backend / Serverless: AWS, CDK
 - Databases: DynamoDB, PostgreSQL  
 - Blockchain / SDKs: Soroban SDK (Stellar), Cosmos-SDK
 
